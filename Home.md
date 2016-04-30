@@ -32,9 +32,8 @@ Yes. A stand-alone version of trans-ATor is available for download and runs on L
 
 ## Why does the output page remain blank?
 
-In case your sequence was not uploaded in proper FASTA format, the output page will remain blank. You can convert your data into proper FASTA format using e.g.  http://www.dnabaser.com/help/tools-converters/MultiFASTA%20Builder/index.htm (batch conversion)
-http://www.ebi.ac.uk/Tools/sfc/readseq/
-http://www-bimas.cit.nih.gov/molbio/readseq/
+In case your sequence was not uploaded in proper FASTA format, the output page will remain blank. You can convert your data into proper FASTA format using e.g.  [MultiFasta builder](http://www.dnabaser.com/help/tools-converters/MultiFASTA%20Builder/index.htm) (batch conversion), [ReadSeq at EBI](http://www.ebi.ac.uk/Tools/sfc/readseq/) or
+[ReadSeq at NIH](http://www-bimas.cit.nih.gov/molbio/readseq/).
 
 
 # How to cite transATor:
@@ -43,5 +42,4 @@ http://www-bimas.cit.nih.gov/molbio/readseq/
 
 # Contacts
 
-Jörn Piel jpiel@ethz.ch
-Christoph Steinbeck steinbeck@ebi.uk 
+transATor is developed by [Pablo Moreno](http://www.ebi.ac.uk/about/people/pablo-moreno) and [Eric Helfrich](http://www.micro.biol.ethz.ch/people/person-detail.html?persid=193667), within the groups of [Christoph Steinbeck](http://www.ebi.ac.uk/about/people/christoph-steinbeck) at EBML-EBI and [Jörn Piel](http://www.micro.biol.ethz.ch/research/piel.html) at ETH Zurich, respectively.
