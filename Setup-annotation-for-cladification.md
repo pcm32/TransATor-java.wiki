@@ -65,3 +65,11 @@ TODO here
 
 The annotation file for the cladification needs to be placed next to the HMMER models for the KS domains, with the same name as the model but with extension .annot_v2.
 
+# Step 7: mvn install java part
+
+# Step 8: install python part
+
+# Step 9: Set environment vars
+
+# Step 10: set Java Preference
+
