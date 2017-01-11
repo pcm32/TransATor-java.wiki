@@ -53,11 +53,11 @@ scripts/hmmerBuildOtherDomains.sh path-to-other-domains-alignment output-path
 
 This bash script should probably be re-written as Python script and be made part of the PKSPredictor-python repo.
 
+# Step 4: KS monomer mol files
 
-# From FASTA alignment and Newick tree files
+Identify the folder where the different chemical building blocks mol files will be available. There should be one file per Clade, and the mol file name needs to match the identifier given to the Clade in the annotation file.
 
-Alternatively, we can use the cladification tree of the KS sequences in Newick format and the FASTA alignment of those KS sequences used to create that tree. Using scripts in the PKSPredictor-core part, the following needs to be executed:
+# Step 5: Place annotation file
 
-```bash
-utilities/getSeparateAlignmentsPerClade.py <newickTreePath> <completeFastaAlignmentPath> <outputpath>
-```
+The annotation file for the cladification needs to be placed next to the HMMER models for the KS domains, with the same name as the model but with extension .annot_v2.
+
