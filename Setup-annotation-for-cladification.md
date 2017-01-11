@@ -1,4 +1,4 @@
-# From FASTA alignment and clade assignment file
+# Setup cladification files
 
 ## Step 1: Create the HMMER models for the KS domains
 
