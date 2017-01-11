@@ -25,14 +25,33 @@ This will leave all needed HMMER model for KSs in `output-path-hmmer-model`.
 ## Step 3: Create HMMER models for other protein domains
 
 Requirements
-- Fasta alignment for each desired domain:
-  - MT
-  - ...fill in here
+- Fasta alignment for each desired domain
+- A domains definition file, which has the fasta file name and the model name to be used for that fasta, separated by tabulator.
+
+Currently, the following domains are detected by the software:
+- ACP
+- BR
+- C_Domains
+- DH
+- ER
+- GNAT
+- KR
+- KS_non_transAT
+- MT
+- OMT
+- OX
+- PS
+- TE
+- AT_AH
+- AT
+- AH
 
 Run:
 ```bash
-
+scripts/hmmerBuildOtherDomains.sh path-to-other-domains-alignment output-path
 ```
+
+This bash script should probably be re-written as Python script and be made part of the PKSPredictor-python repo.
 
 
 # From FASTA alignment and Newick tree files
