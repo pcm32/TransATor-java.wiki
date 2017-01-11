@@ -57,7 +57,11 @@ This bash script should probably be re-written as Python script and be made part
 
 Identify the folder where the different chemical building blocks mol files will be available. There should be one file per Clade, and the mol file name needs to match the identifier given to the Clade in the annotation file.
 
-# Step 5: Place annotation file
+# Step 5: Locate mol files for NRPS aa detected
+
+TODO here
+
+# Step 6: Place annotation file
 
 The annotation file for the cladification needs to be placed next to the HMMER models for the KS domains, with the same name as the model but with extension .annot_v2.
 
